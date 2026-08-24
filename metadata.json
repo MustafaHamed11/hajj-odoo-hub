@@ -1,0 +1,6 @@
+{
+  "name": "Domestic Hajj Management & Tafweej Hub",
+  "description": "Comprehensive Hajj & Umrah Domestic Pilgrims Management system with Role-Based Access Control (RBAC), User & Admin Permissions Management, Real-time Nusuk Webhook Integration, Analytics Dashboard, 24-column Ministry data compatibility, Arabic/English bilingual UI, and smart Excel import/export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
